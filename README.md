@@ -2,7 +2,7 @@
 
 Eine gekürzte Fassung des Spiels zum Ausprobieren: <https://lencripro-art.github.io/DreamDrops/>
 
-- 13 Ausblicke, 12 Anzeigenkarten, 3 Familientipps und 12 Avatare, auf Deutsch, Englisch und Spanisch
+- 13 Ausblicke, 12 Anzeigenkarten, 13 Familientipps und 12 Avatare, auf Deutsch, Englisch und Spanisch
 - Käufe sind Testkäufe, es wird nichts abgebucht.
 - Der Spielstand bleibt im Browser.
 
